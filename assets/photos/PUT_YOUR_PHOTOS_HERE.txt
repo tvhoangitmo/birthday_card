@@ -1,0 +1,1 @@
+Put your photos in this folder. See README.md for adding event pages with one or two photos and choosing whether the caption appears above or below.
