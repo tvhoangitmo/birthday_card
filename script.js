@@ -5,7 +5,7 @@ const RU_ZONE = "Europe/Moscow"; // Saint Petersburg dùng chung múi giờ này
 const VOICE_UNLOCK_HOUR = 20;    // 20:00 ngày 27/12 giờ Nga
 
 // Để test: thay null bằng ví dụ "2026-12-23T21:00:00+03:00". Gửi cho em ấy thì để null.
-const TEST_TIME = "2026-12-27T20:00:00+03:00";
+const TEST_TIME = null;
 
 const PHOTO_START = "2026-12-23T20:00:00+03:00"; // giờ mở ảnh đầu tiên
 const PHOTO_ALL = "2026-12-24T00:00:00+03:00";   // giờ mở hết ảnh
